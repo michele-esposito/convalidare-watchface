@@ -1,0 +1,32 @@
+<WatchFace width="480" height="480">
+<Metadata key="PREVIEW_TIME" value="13:45:00" />
+<Scene backgroundColor="#ff000000">
+<Group name="Interactive" x="0" y="0" width="480" height="480"><Variant mode="AMBIENT" target="alpha" value="0" />
+<PartImage x="0" y="0" width="480" height="480"><Image resource="panel" /></PartImage>
+<PartText x="48" y="196" width="384" height="52"><Text align="CENTER"><Font family="dotmatrix" size="50" color="#ff102400">CONVALIDARE</Font></Text></PartText>
+<DigitalClock x="44" y="242" width="392" height="90"><TimeText x="0" y="0" width="392" height="90" format="hh:mm" hourFormat="24" align="CENTER"><Font family="dotmatrix" size="104" color="#ff102400" /></TimeText></DigitalClock>
+<PartText x="52" y="328" width="376" height="44"><Text align="CENTER"><Font family="dotmatrix" size="44" color="#ff102400"><Template>%s-%s-%d<Parameter expression="[DAY_Z]" /><Parameter expression="[MONTH_Z]" /><Parameter expression="[YEAR]" /></Template></Font></Text></PartText>
+
+</Group>
+<Group name="AlwaysOn" x="0" y="0" width="480" height="480" alpha="0"><Variant mode="AMBIENT" target="alpha" value="255" />
+<PartText x="50" y="180" width="380" height="42"><Text align="CENTER"><Font family="dotmatrix" size="28" color="#ff78976a">CONVALIDARE</Font></Text></PartText>
+<DigitalClock x="50" y="228" width="380" height="80"><TimeText x="0" y="0" width="392" height="90" format="hh:mm" hourFormat="24" align="CENTER"><Font family="dotmatrix" size="64" color="#ff91b783" /></TimeText></DigitalClock>
+</Group>
+<ComplicationSlot slotId="101" x="68" y="104" width="104" height="72" supportedTypes="RANGED_VALUE EMPTY" displayName="@string/red" isCustomizable="FALSE"><Variant mode="AMBIENT" target="alpha" value="75" />
+<BoundingBox x="0" y="0" width="104" height="72" />
+<DefaultProviderPolicy primaryProvider="it.convalidare.bridge/it.convalidare.bridge.RedLedService" primaryProviderType="RANGED_VALUE" defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+<Complication type="RANGED_VALUE"><Condition><Expressions><Expression name="on"><![CDATA[[COMPLICATION.RANGED_VALUE_VALUE] > 0]]></Expression></Expressions><Compare expression="on"><PartImage x="0" y="0" width="104" height="72"><Image resource="led_red" /></PartImage></Compare></Condition></Complication>
+<Complication type="EMPTY" />
+</ComplicationSlot>
+<ComplicationSlot slotId="102" x="190" y="104" width="104" height="72" supportedTypes="RANGED_VALUE EMPTY" displayName="@string/yellow" isCustomizable="FALSE"><Variant mode="AMBIENT" target="alpha" value="75" />
+<BoundingBox x="0" y="0" width="104" height="72" />
+<DefaultProviderPolicy primaryProvider="it.convalidare.bridge/it.convalidare.bridge.YellowLedService" primaryProviderType="RANGED_VALUE" defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+<Complication type="RANGED_VALUE"><Condition><Expressions><Expression name="on"><![CDATA[[COMPLICATION.RANGED_VALUE_VALUE] > 0]]></Expression></Expressions><Compare expression="on"><PartImage x="0" y="0" width="104" height="72"><Image resource="led_yellow" /></PartImage></Compare></Condition></Complication>
+<Complication type="EMPTY" />
+</ComplicationSlot>
+<ComplicationSlot slotId="103" x="308" y="104" width="104" height="72" supportedTypes="RANGED_VALUE EMPTY" displayName="@string/green" isCustomizable="FALSE"><Variant mode="AMBIENT" target="alpha" value="75" />
+<BoundingBox x="0" y="0" width="104" height="72" />
+<DefaultProviderPolicy primaryProvider="it.convalidare.bridge/it.convalidare.bridge.GreenLedService" primaryProviderType="RANGED_VALUE" defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+<Complication type="RANGED_VALUE"><Condition><Expressions><Expression name="on"><![CDATA[[COMPLICATION.RANGED_VALUE_VALUE] > 0]]></Expression></Expressions><Compare expression="on"><PartImage x="0" y="0" width="104" height="72"><Image resource="led_green" /></PartImage></Compare></Condition></Complication>
+<Complication type="EMPTY" />
+</ComplicationSlot></Scene></WatchFace>

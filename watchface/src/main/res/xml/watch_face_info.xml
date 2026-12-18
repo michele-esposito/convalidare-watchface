@@ -1,0 +1,5 @@
+<WatchFaceInfo>
+    <Preview value="@drawable/preview" />
+    <Editable value="false" />
+    <MultipleInstancesAllowed value="false" />
+</WatchFaceInfo>

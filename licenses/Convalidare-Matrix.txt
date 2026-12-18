@@ -1,0 +1,1 @@
+Convalidare Matrix: original 5x7 pixel font generated for this project. Licensed under MIT; see LICENSE.

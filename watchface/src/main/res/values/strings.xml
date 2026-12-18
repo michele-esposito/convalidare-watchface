@@ -1,0 +1,5 @@
+<resources>
+    <string name="red">Rosso · Messaggi</string>
+    <string name="yellow">Giallo · Altre notifiche</string>
+    <string name="green">Verde · Telefonate</string>
+</resources>

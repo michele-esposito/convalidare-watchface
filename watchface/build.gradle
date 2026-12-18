@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'it.convalidare.watchface'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'it.convalidare.watchface'
+        minSdk 33
+        targetSdk 35
+        versionCode 2
+        versionName '0.2-test'
+    }
+}
+

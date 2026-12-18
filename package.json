@@ -1,0 +1,5 @@
+{
+  "name": "convalidare-artwork-tools",
+  "private": true,
+  "devDependencies": { "opentype.js": "1.3.4" }
+}
